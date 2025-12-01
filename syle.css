@@ -1,0 +1,49 @@
+
+        .hero-section {
+            height: 90vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(./image1.avif) center/cover no-repeat;
+        }
+
+        .CONTACT {
+            height: fit-content;
+            background: url(./image21.jpg) center/cover no-repeat;
+        }
+
+        ::placeholder {
+            color: pink !important;
+        }
+
+        #click,
+        label {
+            display: none;
+        }
+
+        
+
+        @media (max-width:576px) {
+
+            label {
+                display: flex;
+            }
+
+            nav ul {
+                flex-direction: column;
+            }
+
+            nav {
+                position: absolute;
+                border: 1px solid white;
+                padding: 5px;
+                border-radius: 20px;
+                left: -140px;
+                background:rgba(0, 0, 0, 0.6) ;
+            }
+
+            #click:checked~nav {
+                left: 2px;
+                top: 50px;
+            }
+
+
+
+        }
